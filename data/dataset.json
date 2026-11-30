@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-11-23T19:51:37.881Z",
-  "publicationRevision": 14,
+  "generatedAt": "2026-11-30T18:07:30.889Z",
+  "publicationRevision": 15,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -71,6 +71,1372 @@
     }
   ],
   "games": [
+    {
+      "schemaVersion": 1,
+      "isTest": false,
+      "gameId": "07050b14-e12d-45aa-9c24-8af227ad8c33",
+      "caseNumber": null,
+      "title": "",
+      "script": {
+        "id": null,
+        "version": null,
+        "name": "Everyone Can Play ru"
+      },
+      "date": "2026-11-30T18:07:19.918Z",
+      "winner": "EVIL_WINS",
+      "playerCountAsExported": 11,
+      "travelerCountAsExported": 2,
+      "fabled": [],
+      "demonBluffs": [
+        "fortuneteller_ru",
+        "empath_ru",
+        "artist_ru"
+      ],
+      "participants": [
+        {
+          "order": 0,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Краус",
+          "dealtRoleLabel": "Азартный игрок",
+          "finalRoleId": "gambler_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 1,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Нптали",
+          "dealtRoleLabel": "Чёрт",
+          "finalRoleId": "imp_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 2,
+          "publicId": "dd2c6f17-c9ab-4ba2-8c20-7de582da2bfc",
+          "databaseName": "izvinis, da",
+          "gameNickname": "izvinis, da",
+          "dealtRoleLabel": "Бабушка",
+          "finalRoleId": "grandmother_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 3,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Бусы сани",
+          "dealtRoleLabel": "Библиотекарь",
+          "finalRoleId": "drunk",
+          "relatedRoleId": "librarian_ru",
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 4,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Лексус",
+          "dealtRoleLabel": "Шут",
+          "finalRoleId": "fool_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 5,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "AIvan",
+          "dealtRoleLabel": "Смотритель воронов",
+          "finalRoleId": "ravenkeeper_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 6,
+          "publicId": "260c8743-8504-44a1-9ced-83f10bb6ad22",
+          "databaseName": "ultimatum",
+          "gameNickname": "Ставка за 300",
+          "dealtRoleLabel": "undertaker_ru",
+          "finalRoleId": "undertaker_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 7,
+          "publicId": "db3d1003-7fa2-4353-a1ff-5674c4dd94c3",
+          "databaseName": "Massonov",
+          "gameNickname": "Massonov",
+          "dealtRoleLabel": "Убийца",
+          "finalRoleId": "assassin_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 8,
+          "publicId": "a5f9a399-ee80-4138-83b7-402d499757df",
+          "databaseName": "Bubenchik",
+          "gameNickname": "Bubenchik",
+          "dealtRoleLabel": "Святой",
+          "finalRoleId": "saint_ru",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 9,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Саша",
+          "dealtRoleLabel": "unknown",
+          "finalRoleId": "barista",
+          "relatedRoleId": null,
+          "finalAlignment": "NEUTRAL",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 10,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Рафаиль",
+          "dealtRoleLabel": "unknown",
+          "finalRoleId": "beggar",
+          "relatedRoleId": null,
+          "finalAlignment": "NEUTRAL",
+          "isDead": false,
+          "usedGhostVote": false
+        }
+      ],
+      "snapshots": [
+        {
+          "index": 0,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                },
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                },
+                {
+                  "role_id": "imp_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                },
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fool_ru",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                },
+                {
+                  "role_id": "imp_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                },
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fool_ru",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                },
+                {
+                  "role_id": "imp_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                },
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fool_ru",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                },
+                {
+                  "role_id": "imp_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Краус",
+              "role_id": "gambler_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "grandmother_ru",
+                  "reminder": "Внук"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Нптали",
+              "role_id": "imp_ru",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "izvinis, da",
+              "role_id": "grandmother_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Ложный след"
+                },
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Бусы сани",
+              "role_id": "drunk",
+              "related_role_id": "librarian_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "drunk",
+                  "reminder": "Пьяница"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Лексус",
+              "role_id": "fool_ru",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fool_ru",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "AIvan",
+              "role_id": "ravenkeeper_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Ставка за 300",
+              "role_id": "undertaker_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "librarian_ru",
+                  "reminder": "Изгой"
+                },
+                {
+                  "role_id": "imp_ru",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin_ru",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin_ru",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "barista",
+                  "reminder": "Действует дважды"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Bubenchik",
+              "role_id": "saint_ru",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Саша",
+              "role_id": "barista",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 10,
+              "player_name": "Рафаиль",
+              "role_id": "beggar",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 1,
       "isTest": false,
