@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-11-30T18:07:30.889Z",
-  "publicationRevision": 15,
+  "generatedAt": "2026-12-05T18:10:44.718Z",
+  "publicationRevision": 16,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -71,6 +71,908 @@
     }
   ],
   "games": [
+    {
+      "schemaVersion": 1,
+      "isTest": false,
+      "gameId": "0623b541-d267-4a8a-869d-f9e0fc8297dd",
+      "caseNumber": null,
+      "title": "",
+      "script": {
+        "id": 180,
+        "version": "1.0.0",
+        "name": "Sects and Violets"
+      },
+      "date": "2026-12-05T18:10:33.102Z",
+      "winner": "EVIL_WINS",
+      "playerCountAsExported": 9,
+      "travelerCountAsExported": 1,
+      "fabled": [],
+      "demonBluffs": [
+        "snakecharmer",
+        "savant",
+        "philosopher"
+      ],
+      "participants": [
+        {
+          "order": 0,
+          "publicId": "260c8743-8504-44a1-9ced-83f10bb6ad22",
+          "databaseName": "ultimatum",
+          "gameNickname": "ultimatum",
+          "dealtRoleLabel": "vigormortis",
+          "finalRoleId": "vigormortis",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 1,
+          "publicId": "db3d1003-7fa2-4353-a1ff-5674c4dd94c3",
+          "databaseName": "Massonov",
+          "gameNickname": "Massonov",
+          "dealtRoleLabel": "Мудрец",
+          "finalRoleId": "eviltwin",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 2,
+          "publicId": "e60098b9-4e05-4b59-a9b0-efbe123e0dce",
+          "databaseName": "obliseyouv20",
+          "gameNickname": "obliseyouv20",
+          "dealtRoleLabel": "Сновидец",
+          "finalRoleId": "snakecharmer",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 3,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Letovist",
+          "dealtRoleLabel": "Яга",
+          "finalRoleId": "pithag",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 4,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Viola",
+          "dealtRoleLabel": "Оракул",
+          "finalRoleId": "oracle",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 5,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Baba Yaga",
+          "dealtRoleLabel": "Художник",
+          "finalRoleId": "artist",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 6,
+          "publicId": "dd2c6f17-c9ab-4ba2-8c20-7de582da2bfc",
+          "databaseName": "izvinis, da",
+          "gameNickname": "i офицеры Маркаряна",
+          "dealtRoleLabel": "Швея",
+          "finalRoleId": "seamstress",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 7,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Ош поро кугу юмо",
+          "dealtRoleLabel": "Жонглёр",
+          "finalRoleId": "juggler",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 8,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Дима",
+          "dealtRoleLabel": "butcher",
+          "finalRoleId": "butcher",
+          "relatedRoleId": null,
+          "finalAlignment": "NEUTRAL",
+          "isDead": false,
+          "usedGhostVote": false
+        }
+      ],
+      "snapshots": [
+        {
+          "index": 0,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "sage",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "sage",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "artist",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "snakecharmer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vigormortis",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "artist",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "snakecharmer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vigormortis",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "artist",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "snakecharmer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vigormortis",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "artist",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "ultimatum",
+              "role_id": "vigormortis",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Massonov",
+              "role_id": "eviltwin",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "obliseyouv20",
+              "role_id": "snakecharmer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vigormortis",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Letovist ",
+              "role_id": "pithag",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Viola",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Baba Yaga",
+              "role_id": "artist",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "artist",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "i офицеры Маркаряна",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "4"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Дима",
+              "role_id": "butcher",
+              "alignment": "NEUTRAL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 1,
       "isTest": false,
