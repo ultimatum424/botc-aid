@@ -1,0 +1,179 @@
+[
+  {
+    "id": "_meta",
+    "author": "leos_punch",
+    "name": "The Night Is Short",
+    "firstNight": [
+      "dusk",
+      "dawn",
+      "leviathan_ru"
+    ],
+    "otherNight": [
+      "dusk",
+      "scholar_fall_of_rome-sVz5V8",
+      "monk_ru",
+      "standardbearer_fall_of_rome-2Xa6UW",
+      "towncrier_ru",
+      "dawn",
+      "leviathan_ru"
+    ]
+  },
+  {
+    "id": "standardbearer_fall_of_rome-2Xa6UW",
+    "name": "Знаменосец",
+    "image": "https://botc.1nv.is/w/images/a/a1/Standardbearer_fall_of_rome.png",
+    "team": "townsfolk",
+    "ability": "Когда вас номинировали, вы можете сделать уникальное публичное заявление о номинирующем (не о себе). Ночью вы узнаете, было ли оно верным.",
+    "flavor": "Говори не всегда то, что знаешь. Но всегда знай, что говоришь.",
+    "firstNight": 0,
+    "otherNight": 24,
+    "otherNightReminder": "Если публичное заявление Знаменосца было правдой: покажите сигнал головой (кивок 'правда'). В противном случае: покажите сигнал головой (покачивание 'ложь').",
+    "reminders": [
+      "Правда",
+      "Ложь"
+    ]
+  },
+  {
+    "id": "scholar_fall_of_rome-sVz5V8",
+    "name": "Учёный",
+    "image": "https://botc.1nv.is/w/images/9/9b/Scholar_fall_of_rome.png",
+    "team": "townsfolk",
+    "ability": "Первый раз, когда вы номинируете живого Изгоя, он немедленно становится отсутствующим в игре Горожанином. [+1 Изгой]",
+    "flavor": "Когда ты просыпаешься утром, подумай о том, какая это драгоценная привилегия - быть живым, дышать, думать, наслаждаться, любить.",
+    "firstNight": 0,
+    "otherNight": 2,
+    "otherNightReminder": "Если Учёный выдвинул Чужака сегодня, поместите жетон НЕТ СПОСОБНОСТИ. Разбудите выдвинутого игрока. Покажите 'Ты', затем его новый жетон персонажа.",
+    "reminders": [
+      "Был Изгоем",
+      "Нет Способности"
+    ],
+    "setup": true
+  },
+  {
+    "id": "towncrier_ru",
+    "name": "Глашатай",
+    "image": "https://botc.1nv.is/w/images/b/b7/Towncrier.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь*: вы узнаёте, номинировал ли Приспешник прошедшим днём.",
+    "firstNight": 0,
+    "otherNight": 5,
+    "otherNightReminder": "Покажите Глашатаю знак «Да», если Приспешник номинировал игрока прошедшим днём. В противном случае покажите знак «Нет».",
+    "reminders": [
+      "Номинировал"
+    ]
+  },
+  {
+    "id": "monk_ru",
+    "name": "Монах",
+    "image": "https://botc.1nv.is/w/images/4/44/Monk.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь*: выберите игрока (кроме себя). Этот игрок защищён от Демона текущей ночью.",
+    "firstNight": 0,
+    "otherNight": 4,
+    "otherNightReminder": "Монах указывает на любого игрока, кроме себя. Поставьте пометку «Защищён» рядом с жетоном роли выбранного игрока.",
+    "reminders": [
+      "Защищён"
+    ]
+  },
+  {
+    "id": "virgin_ru",
+    "name": "Девственница",
+    "image": "https://botc.1nv.is/w/images/4/43/Virgin.png",
+    "team": "townsfolk",
+    "ability": "Первый раз, когда вас номинируют, если номинирующий – Горожанин, его немедленно казнят.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Номинирована"
+    ]
+  },
+  {
+    "id": "cannibal_ru",
+    "name": "Каннибал",
+    "image": "https://botc.1nv.is/w/images/e/ed/Cannibal.png",
+    "team": "townsfolk",
+    "ability": "Вы обладаете способностью последнего умершего в результате казни игрока. Если он злой, вы отравлены, пока добрый игрок не умрет в результате казни.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Отравлен"
+    ],
+    "jinxes": [
+      {
+        "id": "elephant_ru",
+        "reason": "Если Каннибал получает способность Слона, Каннибал узнает об этом."
+      }
+    ]
+  },
+  {
+    "id": "elephant_ru",
+    "name": "Слон",
+    "image": "https://download.dashmap.live/3b6a6355-5da4-4fe7-85fe-0ee7a5c4c138/elephant.png",
+    "team": "outsider",
+    "ability": "Во время публичных обсуждений держите большой предмет или занимайте неудобную позу. За каждого доброго игрока внушающего, что вы - Слон, добрый игрок может быть пьян до заката.",
+    "flavor": "Слон редкий, полосатый. Характер мягкий, добрый. Особые приметы: очень любит рыбий жир, при звуках флейты теряет волю.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Внушал",
+      "Пьян"
+    ]
+  },
+  {
+    "id": "mortician_ru",
+    "name": "Могильщик",
+    "image": "https://botc.1nv.is/w/images/a/ad/Mortician_huadengchushang.png",
+    "team": "outsider",
+    "ability": "Если живы хотя бы 5 игроков (Странники не считаются), и вы номинировали и казнили Демона, вы становитесь злым Демоном.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Является Могильщиком"
+    ]
+  },
+  {
+    "id": "boomdandy_ru",
+    "name": "Подрывник",
+    "image": "https://botc.1nv.is/w/images/b/b0/Boomdandy.png",
+    "team": "minion",
+    "ability": "Если вас казнят, все, кроме 3 игроков, умирают. После обратного отсчета от 10 до 1 игрок, на которого указывает большинство игроков, умирает.",
+    "firstNight": 0,
+    "otherNight": 0
+  },
+  {
+    "id": "goblin_ru",
+    "name": "Гоблин",
+    "image": "https://botc.1nv.is/w/images/d/d2/Goblin.png",
+    "team": "minion",
+    "ability": "Если вы публично называетесь Гоблином, когда вас номинировали, а затем вас казнят в этот же день, ваша команда побеждает.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Назвался Гоблином"
+    ]
+  },
+  {
+    "id": "leviathan_ru",
+    "name": "Левиафан",
+    "image": "https://botc.1nv.is/w/images/0/0a/Leviathan.png",
+    "team": "demon",
+    "ability": "Если казнено более одного доброго игрока, зло побеждает. Всем игрокам известно, что ваша роль присутствует в игре. После 5 дня зло побеждает.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "День 1",
+      "День 2",
+      "День 3",
+      "День 4",
+      "День 5",
+      "Казнён"
+    ],
+    "jinxes": [
+      {
+        "id": "monk_ru",
+        "reason": "Если Левиафан номинирует и казнит игрока, защищённого Монахом, побеждает добро."
+      }
+    ]
+  },
+  "bootlegger"
+]

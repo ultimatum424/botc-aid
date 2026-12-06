@@ -1,0 +1,513 @@
+[
+  {
+    "id": "_meta",
+    "name": "Erratanomicon",
+    "author": "Corey and Bell",
+    "logo": "https://i.ibb.co/Z6Sg4cDt/image.png",
+    "hideTitle": true,
+    "background": "https://i.ibb.co/HDYWh00K/Untitled-Artwork-80.png",
+    "almanac": "https://coreyandbell.weebly.com/erratanomicon.html"
+  },
+  {
+    "id": "green_chef",
+    "name": "Повар",
+    "image": [
+      "https://i.ibb.co/v4hHv228/Green-Chef.png",
+      "https://i.ibb.co/4ZFdNhJR/Green-Chef.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вступление: вы узнаёте, сколько пар злых игроков присутствует в игре.",
+    "flavor": "Сегодняшние заказы столиков выглядят странно. Никогда прежде миссис Мэйуэзер не водила компанию с тем негодником с Хадсон-лейн. И всё же этим вечером у них столик на двоих. Странно.",
+    "firstNight": 55,
+    "firstNightReminder": "Покажите число на пальцах.",
+    "setup": false
+  },
+  {
+    "id": "green_noble",
+    "name": "Аристократ",
+    "image": [
+      "https://i.ibb.co/Gv4mckKD/Green-Noble.png",
+      "https://i.ibb.co/sdtc52GS/Green-Noble.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вступление: вы узнаёте 3 игроков, из которых ровно один является злым.",
+    "flavor": "Сарказм и впрямь низшая форма остроумия. Но, отвечая на вашу критику, сэр, это всё же форма остроумия.",
+    "firstNight": 65,
+    "firstNightReminder": "Укажите на 3 игроков с пометкой *ЗНАЕТ*.",
+    "reminders": [
+      "Знает",
+      "Знает",
+      "Знает"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_grandmother",
+    "name": "Бабушка",
+    "image": [
+      "https://i.ibb.co/GvTV0JwN/Green-Grandmother.png",
+      "https://i.ibb.co/CyHpkDr/Green-Grandmother.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вступление: вы узнаёте доброго игрока и его роль. Если Демон его убивает, вы тоже умираете.",
+    "flavor": "Возьми курточку, если выйдешь на улицу, милый. И термос. И шарф. У меня ведь слабое сердце. Что же я буду делать, если ты простудишься... или хуже?",
+    "firstNight": 59,
+    "firstNightReminder": "Укажите на игрока-внука и покажите его жетон роли.",
+    "otherNight": 73,
+    "otherNightReminder": "Если Внука убил Демон, Бабушка тоже умирает. :reminder:",
+    "reminders": [
+      "Внук",
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_librarian",
+    "name": "Библиотекарь",
+    "image": [
+      "https://i.ibb.co/97ZVpkB/Green-Librarian.png",
+      "https://i.ibb.co/gLQKvqY0/Green-Librarian.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вступление: вы узнаёте, что один из двух игроков является определённым Изгоем или что в игре отсутствуют Изгои.",
+    "flavor": "Разумеется, мадам, при обычных обстоятельствах вы могли бы взять Codex Malificarium из библиотечного хранилища. Однако вы, похоже, не являетесь членом библиотеки.",
+    "firstNight": 53,
+    "firstNightReminder": "Покажите жетон роли Изгоя. Укажите на игроков с пометками *ИЗГОЙ* и *ЛОЖНЫЙ СЛЕД*.",
+    "reminders": [
+      "Изгой",
+      "Ложный след"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_chambermaid",
+    "name": "Горничная",
+    "image": [
+      "https://i.ibb.co/0VMStFXx/Green-Chambermaid.png",
+      "https://i.ibb.co/fY3mnbKf/Green-Chambermaid.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждую ночь: выберите двух живых игроков (кроме себя). Вы узнаёте, сколько из них проснулось текущей ночью из-за своей способности.",
+    "flavor": "Я ничего такого не видала, миледи. Прошу прощения, но если б я что и видала, так уж точно не хозяина дома, что крался в лабораторию профессора часов этак в одиннадцать и мешал мудрёные зелья, прямо как вы и сказали, мисс.",
+    "firstNight": 76,
+    "firstNightReminder": "Горничная выбирает двух живых игроков. Покажите число на пальцах.",
+    "otherNight": 95,
+    "otherNightReminder": "Горничная выбирает двух живых игроков. Покажите число на пальцах.",
+    "setup": false
+  },
+  {
+    "id": "green_monk",
+    "name": "Монах",
+    "image": [
+      "https://i.ibb.co/d0ryfbMJ/Green-Monk.png",
+      "https://i.ibb.co/HDTGRhSZ/Green-Monk.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите игрока (кроме себя). Он защищён от Демона текущей ночью.",
+    "flavor": "Дурной и смертоносный ветер дует этой ночью. Идём, брат мой, укройся в аббатстве, пока бушует буря. Моим словом или моей жизнью — ты будешь в безопасности.",
+    "otherNight": 24,
+    "otherNightReminder": "Монах выбирает игрока. :reminder:",
+    "reminders": [
+      "Защищён"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_gambler",
+    "name": "Азартный игрок",
+    "image": [
+      "https://i.ibb.co/6cBhD0p5/Green-Gambler.png",
+      "https://i.ibb.co/qL5Dp3nQ/Green-Gambler.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите игрока и угадайте его роль. Если вы не угадали, вы умираете.",
+    "flavor": "Орёл — я выиграл. Решка — ты проиграл.",
+    "otherNight": 21,
+    "otherNightReminder": "Азартный игрок выбирает игрока и роль. :reminder:",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_exorcist",
+    "name": "Экзорцист",
+    "image": [
+      "https://i.ibb.co/BVGxZj42/Green-Exorcist.png",
+      "https://i.ibb.co/PGgH9jPt/Green-Exorcist.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите игрока (не того же, что в прошлую ночь). Если вы выбрали Демона, он узнаёт, кто вы, и не просыпается текущей ночью.",
+    "flavor": "Изгоняем тебя, всякий нечистый дух, всякая сатанинская сила, всякий натиск адского супостата, всякий легион, всякое дьявольское сборище и секта, во имя и силою Господа нашего Иисуса Христа. Повелеваем тебе: сгинь и беги прочь от Церкви Божией, от душ, сотворённых Богом по образу Его и искупленных драгоценной кровью божественного Агнца.",
+    "otherNight": 36,
+    "otherNightReminder": "Экзорцист выбирает игрока. :reminder: Усыпите Экзорциста. Если Экзорцист выбрал Демона: разбудите Демона. Покажите жетоны *ЭТА РОЛЬ ВЫБРАЛА ВАС* и Экзорциста. Укажите на Экзорциста.",
+    "reminders": [
+      "Выбран"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_gossip",
+    "name": "Сплетница",
+    "image": [
+      "https://i.ibb.co/xKNMnYmW/Green-Gossip.png",
+      "https://i.ibb.co/WpcWk8wM/Green-Gossip.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждый день: вы можете сделать публичное заявление. Ночью, если оно было верным, один из игроков умирает.",
+    "flavor": "Бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла-бла. Бла.",
+    "otherNight": 58,
+    "otherNightReminder": "Если Сплетница должна убить игрока, он умирает. :reminder:",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_savant",
+    "name": "Савант",
+    "image": [
+      "https://i.ibb.co/VRMTmxH/Green-Savant.png",
+      "https://i.ibb.co/jPLnsZwv/Green-Savant.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Каждый день: вы можете приватно навестить Рассказчика, чтобы узнать два факта. Один из них – правда, а другой – ложь.",
+    "flavor": "Семьдесят две спички на полу... солнце садится рано, но луна неизменна... обрывок ткани... зло в особняке... три на три... тот, кому мы доверяли, не тот, кем кажется... зелёный огонь означает магний... осадок, но узор неверный... Семьдесят две спички на полу...",
+    "setup": false
+  },
+  {
+    "id": "green_fisherman",
+    "name": "Рыбак",
+    "image": [
+      "https://i.ibb.co/RfZ6Y1M/Green-Fisherman.png",
+      "https://i.ibb.co/0pjxMFnM/Green-Fisherman.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Один раз за игру, днём: приватно навестите Рассказчика, чтобы получить совет, который поможет победить вашей команде.",
+    "flavor": "Это было моё любимое место на реке... видишь, как солнечный свет рисует радугу от монастыря до рынка? Здесь лучше всего ловилась крупная рыба. И чем старше я становлюсь, тем крупнее она была.",
+    "reminders": [
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_soldier",
+    "name": "Солдат",
+    "image": [
+      "https://i.ibb.co/HfknHGT0/Green-Soldier.png",
+      "https://i.ibb.co/tg57cpc/Green-Soldier.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вы защищены от Демона.",
+    "flavor": "Как Давид сказал Голиафу, как Тесей сказал Минотавру, как Арджуна сказал Бхагадатте... Нет.",
+    "setup": false
+  },
+  {
+    "id": "green_cannibal",
+    "name": "Каннибал",
+    "image": [
+      "https://i.ibb.co/spkf5y34/Green-Cannibal.png",
+      "https://i.ibb.co/MDjZKYzk/Green-Cannibal.png"
+    ],
+    "team": "townsfolk",
+    "edition": "green",
+    "ability": "Вы обладаете способностью последнего умершего казнённого игрока. Если он злой, вы отравлены, пока добрый игрок не умрёт в результате казни.",
+    "flavor": "Не люблю клоунов. У них смешной вкус.",
+    "reminders": [
+      "Отравлен",
+      "Обед"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_drunk",
+    "name": "Пьяница",
+    "image": [
+      "https://i.ibb.co/JL4XdNt/Green-Drunk.png",
+      "https://i.ibb.co/HfcNZMFx/Green-Drunk.png"
+    ],
+    "team": "outsider",
+    "edition": "green",
+    "ability": "Вы не знаете, что вы – Пьяница. Вы считаете себя определённым Горожанином.",
+    "flavor": "Я лишь *ик* выпиваю за компанию, дорогая. Признаю, компанию я *рыг* вожу обильную.",
+    "remindersGlobal": [
+      "Это Пьяница"
+    ],
+    "setup": true,
+    "special": [
+      {
+        "type": "selection",
+        "name": "bag-disabled"
+      },
+      {
+        "type": "reveal",
+        "name": "replace-character"
+      }
+    ]
+  },
+  {
+    "id": "green_tinker",
+    "name": "Механик",
+    "image": [
+      "https://i.ibb.co/LhBNw3rP/Green-Tinker.png",
+      "https://i.ibb.co/4Z8TkJ6B/Green-Tinker.png"
+    ],
+    "team": "outsider",
+    "edition": "green",
+    "ability": "Вы можете умереть в любой момент.",
+    "flavor": "Кажется, я вижу, в чём проблема. К счастью, у меня есть идея! Эта катапульта будет бить вдвое дальше, стоит лишь слегка её подправить...",
+    "otherNight": 71,
+    "otherNightReminder": "Механик может умереть. :reminder:",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_sweetheart",
+    "name": "Душечка",
+    "image": [
+      "https://i.ibb.co/ynFtC5W9/Green-Sweetheart.png",
+      "https://i.ibb.co/mV8PzXkP/Green-Sweetheart.png"
+    ],
+    "team": "outsider",
+    "edition": "green",
+    "ability": "Когда вы умираете, один из игроков впредь становится пьяным.",
+    "flavor": "Я никогда её не забуду. Никогда.",
+    "otherNight": 61,
+    "otherNightReminder": "Если Душечка умерла, один из игроков немедленно становится пьяным. Если вы ещё этого не сделали, сделайте сейчас. :reminder:",
+    "reminders": [
+      "Пьян"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_mutant",
+    "name": "Уродец",
+    "image": [
+      "https://i.ibb.co/JRTDhSg2/Green-Mutant.png",
+      "https://i.ibb.co/VWBbtbQB/Green-Mutant.png"
+    ],
+    "team": "outsider",
+    "edition": "green",
+    "ability": "Если вы внушаете, что являетесь Изгоем, вы можете быть казнены.",
+    "flavor": "Я не урод! Я человек! Сжальтесь!",
+    "setup": false
+  },
+  {
+    "id": "green_godfather",
+    "name": "Крёстный отец",
+    "image": [
+      "https://i.ibb.co/Hc39yNn/Green-Godfather.png",
+      "https://i.ibb.co/7J1ZvNLY/Green-Godfather.png"
+    ],
+    "team": "minion",
+    "edition": "green",
+    "ability": "Вступление: вы узнаёте, какие Изгои присутствуют в игре. Если днём умер Изгой, ночью выберите игрока. Он умирает. [-1 или +1 Изгой]",
+    "flavor": "Обычно это просто дела. Но когда ты оскорбляешь мою дочь, ты оскорбляешь меня. А когда ты оскорбляешь меня, ты оскорбляешь мою семью. Тебе и правда стоит быть осторожнее — было бы жаль, если бы с тобой приключилось несчастье.",
+    "firstNight": 38,
+    "firstNightReminder": "Покажите жетоны ролей всех Изгоев, присутствующих в игре.",
+    "otherNight": 57,
+    "otherNightReminder": "Если сегодня умер Изгой, Крёстный отец выбирает игрока. :reminder:",
+    "reminders": [
+      "Умер сегодня",
+      "Мёртв"
+    ],
+    "setup": true
+  },
+  {
+    "id": "green_spy",
+    "name": "Шпион",
+    "image": [
+      "https://i.ibb.co/4RhJSpk9/Green-Spy.png",
+      "https://i.ibb.co/dqKTKxT/Green-Spy.png"
+    ],
+    "team": "minion",
+    "edition": "green",
+    "ability": "Каждую ночь: загляните в Гримуар. Вы можете определяться добрым и как Горожанин или Изгой, даже будучи мёртвым.",
+    "flavor": "Всякий пивовар, что знает толк в хмелю, ведает: ничто не льёт беду быстрее варева, где шпионы двоятся.",
+    "firstNight": 72,
+    "firstNightReminder": "Покажите Шпиону Гримуар на столько, сколько ему нужно.",
+    "otherNight": 92,
+    "otherNightReminder": "Покажите Шпиону Гримуар на столько, сколько ему нужно.",
+    "setup": false,
+    "special": [
+      {
+        "type": "signal",
+        "name": "grimoire",
+        "time": "night"
+      }
+    ]
+  },
+  {
+    "id": "green_cerenovus",
+    "name": "Цереновус",
+    "image": [
+      "https://i.ibb.co/MxGTVZ5B/Green-Cerenovus.png",
+      "https://i.ibb.co/vbbsQgK/Green-Cerenovus.png"
+    ],
+    "team": "minion",
+    "edition": "green",
+    "ability": "Каждую ночь: выберите игрока и добрую роль. На следующий день этот игрок должен внушать, что обладает указанной ролью, иначе он может быть казнён.",
+    "flavor": "Реальность — всего лишь мнение. А именно — моё мнение.",
+    "firstNight": 43,
+    "firstNightReminder": "Цереновус выбирает игрока и роль. :reminder: Усыпите Цереновуса. Разбудите цель. Покажите жетон *ЭТА РОЛЬ ВЫБРАЛА ВАС*, жетон Цереновуса, затем жетон роли, в которой нужно безумствовать.",
+    "otherNight": 28,
+    "otherNightReminder": "Цереновус выбирает игрока и роль. :reminder: Усыпите Цереновуса. Разбудите цель. Покажите жетон *ЭТА РОЛЬ ВЫБРАЛА ВАС*, жетон Цереновуса, затем жетон роли, в которой нужно безумствовать.",
+    "reminders": [
+      "Безумие"
+    ],
+    "setup": false,
+    "jinxes": [
+      {
+        "id": "goblin",
+        "reason": "Цереновус может заставить игрока безумствовать, что он Гоблин."
+      }
+    ]
+  },
+  {
+    "id": "green_assassin",
+    "name": "Убийца",
+    "image": [
+      "https://i.ibb.co/VY5kFgs2/Green-Assassin.png",
+      "https://i.ibb.co/dw20d3t5/Green-Assassin.png"
+    ],
+    "team": "minion",
+    "edition": "green",
+    "ability": "Один раз за игру, ночью*: выберите игрока. Он умирает, даже если по какой-либо причине не может умереть.",
+    "flavor": "...",
+    "otherNight": 56,
+    "otherNightReminder": "Убийца может выбрать игрока. :reminder: :reminder:",
+    "reminders": [
+      "Мёртв",
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  "spiritofivory",
+  {
+    "id": "erratanomicon",
+    "name": "Erratanomicon",
+    "image": [
+      "https://i.ibb.co/0VBL0wMp/image.png"
+    ],
+    "team": "loric",
+    "ability": "Каждую ночь Демон может выбрать добрую роль и изменить одно слово в её способности. Если изменение принято, Демон не просыпается этой ночью. Если эта роль в игре, игрок узнаёт об этом. Это может происходить столько раз, сколько Приспешников предусмотрено для данного числа игроков.",
+    "flavor": "Демон __ меня(ет) __ способност_(и), __ чтобы __ привести __ добрую команду ___ к окончательному __ поражению.",
+    "firstNight": 1,
+    "firstNightReminder": "Разбудите Демона. Покажите жетон *ИЗМЕНИТЬ СПОСОБНОСТЬ?*. Демон может выбрать роль и изменить одно слово в её способности. Если вы принимаете это, кивните. Усыпите Демона. :reminder: Если эта роль в игре, разбудите изменённого игрока и сообщите ему новое изменение. :reminder:",
+    "otherNight": 1,
+    "otherNightReminder": "Разбудите Демона. Покажите жетон *ИЗМЕНИТЬ СПОСОБНОСТЬ?*. Демон может выбрать роль и изменить одно слово в её способности. Если вы принимаете это, кивните. Усыпите Демона. :reminder: Если эта роль в игре, разбудите изменённого игрока и сообщите ему новое изменение. :reminder:",
+    "remindersGlobal": [
+      "Не просыпается",
+      "Изменено",
+      "Изменено",
+      "Изменено",
+      "Изменено"
+    ],
+    "special": [
+      {
+        "type": "signal",
+        "name": "card",
+        "value": "Изменить способность?",
+        "time": "night",
+        "global": "demon"
+      }
+    ]
+  },
+  {
+    "id": "green_imp",
+    "name": "Чёрт",
+    "image": [
+      "https://i.ibb.co/MkzFJ98p/Green-Imp.png",
+      "https://i.ibb.co/4RFMjNTR/Green-Imp.png"
+    ],
+    "team": "demon",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите игрока. Он умирает. Если вы убиваете себя таким образом, один из Приспешников становится Чёртом.",
+    "flavor": "Мы должны держать ум острым, а меч — ещё острее. Зло ходит среди нас и не остановится ни перед чем, чтобы погубить нас, добрый простой народ, и обратить наш славный город в руины. Не доверяйте никому. Но если уж вам нужно кому-то довериться — доверьтесь мне.",
+    "otherNight": 40,
+    "otherNightReminder": "Чёрт выбирает игрока. :reminder: Если Чёрт выбрал себя: замените жетон одного живого Приспешника запасным жетоном Чёрта. Усыпите старого Чёрта. Разбудите нового Чёрта. Покажите жетон *ВЫ ТЕПЕРЬ*, затем жетон Чёрта.",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_shabaloth",
+    "name": "Шабалот",
+    "image": [
+      "https://i.ibb.co/C3JhZ2jf/Green-Shabaloth.png",
+      "https://i.ibb.co/yF81TqF7/Green-Shabaloth.png"
+    ],
+    "team": "demon",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите двух игроков. Они умирают. Один из мёртвых игроков, выбранных вами в прошлую ночь, может ожить.",
+    "flavor": "Blarg f'taag nm mataan! No sho gumtha m'sik na yuuu. Fluuuuuuuuurg h-sikkkh.",
+    "otherNight": 43,
+    "otherNightReminder": "Ранее выбранный игрок может воскреснуть. :reminder: Шабалот выбирает двух игроков. :reminder: :reminder:",
+    "reminders": [
+      "Мёртв",
+      "Мёртв",
+      "Жив"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_po",
+    "name": "По",
+    "image": [
+      "https://i.ibb.co/KcrKQN2T/Green-Po.png",
+      "https://i.ibb.co/ZzDgnZCC/Green-Po.png"
+    ],
+    "team": "demon",
+    "edition": "green",
+    "ability": "Каждую ночь*: вы можете выбрать игрока. Он умирает. Если в прошлый раз вы не сделали выбор, выберите трёх игроков.",
+    "flavor": "Хочешь цветок? Мне так одиноко.",
+    "otherNight": 44,
+    "otherNightReminder": "По может выбрать игрока ИЛИ выбирает трёх игроков, если прошлой ночью не выбрал никого. :reminder: или :reminder: :reminder: :reminder:",
+    "reminders": [
+      "Мёртв",
+      "Мёртв",
+      "Мёртв",
+      "3 атаки"
+    ],
+    "setup": false
+  },
+  {
+    "id": "green_vigormortis",
+    "name": "Вигормортис",
+    "image": [
+      "https://i.ibb.co/YFQkQj2N/Green-Vigormortis.png",
+      "https://i.ibb.co/nFtrVRz/Green-Vigormortis.png"
+    ],
+    "team": "demon",
+    "edition": "green",
+    "ability": "Каждую ночь*: выберите игрока. Он умирает. Убитые вами Приспешники сохраняют свои способности и отравляют одного соседнего Горожанина. [-1 Изгой]",
+    "flavor": "Все двери — одна дверь. Все ключи — один ключ. Все чаши — одна чаша; но всякий, кто пьёт воду, которую Я даю, не будет жаждать вовек, и вода эта станет в нём источником, бьющим в жизнь вечную.",
+    "otherNight": 49,
+    "otherNightReminder": "Вигормортис выбирает игрока. :reminder: Если этот игрок — Приспешник, отравите соседнего Горожанина. :reminder: :reminder:",
+    "reminders": [
+      "Мёртв",
+      "Есть способность",
+      "Есть способность",
+      "Есть способность",
+      "Отравлен",
+      "Отравлен",
+      "Отравлен"
+    ],
+    "setup": true
+  }
+]

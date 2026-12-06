@@ -1,34 +1,39 @@
 import {summarize,filterGames} from './model.mjs';
-import { renderGrimoire, roleArt } from './grimoire.mjs?v=8';
-import { loadScenarioCatalog, renderScenarioCards, roleKey, scenarioFor, scenarioTitle, standardRoleName } from './scenarios.mjs?v=2';
+import { reminderRole, renderGrimoire, roleArt } from './grimoire.mjs?v=11';
+import { baseRoleId, createRoleResolver, loadScenarioCatalog, renderScenarioCards, roleKey, scenarioFor, scenarioTitle } from './scenarios.mjs?v=4';
+import { standardAbilities } from './role-abilities.mjs';
 
 const $=id=>document.getElementById(id);
 const alignments={GOOD:'Добро',EVIL:'Зло',NEUTRAL:'Нейтральная'};
 const winners={GOOD_WINS:'Победа добра',EVIL_WINS:'Победа зла',NOT_RECORDED:'Результат не указан'};
-// Display aliases only. Machine role IDs in the generated dataset stay unchanged.
-const roles={poisoner:'Отравитель',washerwoman:'Прачка',slayer:'Истребитель',recluse:'Затворник',imp:'Бес',empath:'Эмпат',
-  fortune_teller:'Гадалка',fortuneteller:'Гадалка',ravenkeeper:'Хранитель воронов',drunk:'Пьяница',chef:'Повар',baron:'Барон',
-  professor:'Профессор',zombuul:'Зомбуль',goon:'Головорез',apprentice:'Подмастерье',angel:'Ангел',klutz:'Неуклюжий',
-  fanggu:'Фан Гу',philosopher:'Философ',oracle:'Оракул',vigormortis:'Вигормортис',gambler:'Азартный Игрок',gossip:'Сплетница',
-  grandmother:'Бабушка',godfather:'Крёстный отец',devilsadvocate:'Адвокат дьявола',moonchild:'Лунное дитя',
-  fool:'Шут',sailor:'Матрос',pacifist:'Пацифист',chambermaid:'Горничная',exorcist:'Экзорцист',
-  snakecharmer:'Заклинатель змей',witch:'Ведьма',pithag:'Ведьма ямы',sweetheart:'Милочка',
-  cerenovus:'Цереновус',dreamer:'Сновидец',artist:'Художник',seamstress:'Швея',sage:'Мудрец',mathematician:'Математик',
-  librarian:'Библиотекарь',butler:'Дворецкий',monk:'Монах',undertaker:'Гробовщик',virgin:'Девственница',
-  scarletwoman:'Алая женщина',spy:'Шпион',soldier:'Солдат',mayor:'Мэр',investigator:'Следователь',
-  juggler:'Жонглёр',courtier:'Придворный',assassin:'Ассасин',flowergirl:'Цветочница',innkeeper:'Трактирщик',
-  mastermind:'Кукловод',mutant:'Мутант',nodashii:'Но Даши',pukka:'Пукка',savant:'Учёный',shabaloth:'Шабалот',tinker:'Лудильщик',towncrier:'Глашатай'};
-const catalog = new Map();
-function role(value) {
-  const key = roleKey(value);
-  if (/_ru$/i.test(value ?? '')) {
-    const localized = catalog.get('who-me-definitely-not')?.lookup.get(key)?.name;
-    if (localized) return localized;
-  }
-  return standardRoleName(key) ?? (Object.hasOwn(roles, key) ? roles[key] : value) ?? '—';
-}
+let catalog = new Map();
+let resolveRole = createRoleResolver(catalog);
+const role = (value, scenario) => resolveRole(value, scenario)?.name ?? (value || '—');
 const node=(tag,text,className)=>{const el=document.createElement(tag);if(text!=null)el.textContent=String(text);if(className)el.className=className;return el;};
-function tag(text,team){return node('span',text,`tag ${team==='GOOD'||team==='GOOD_WINS'?'good':team==='EVIL'||team==='EVIL_WINS'?'evil':'neutral'}`);}
+const roleDialog = $('role-dialog');
+let roleDialogTrigger;
+roleDialog.addEventListener('close', () => {
+  if (roleDialogTrigger?.isConnected) roleDialogTrigger.focus({preventScroll: true});
+  roleDialogTrigger = null;
+});
+function bindRoleDescription(button, id, name, character, alignment) {
+  button.type = 'button';
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.addEventListener('click', () => {
+    roleDialogTrigger = button;
+    $('role-dialog-art').replaceChildren(roleArt(id, name, character, alignment));
+    $('role-dialog-name').textContent = name;
+    const defaultId = baseRoleId(character?.id ?? id);
+    $('role-dialog-ability').textContent = character?.ability?.trim()
+      || (Object.hasOwn(standardAbilities, defaultId) ? standardAbilities[defaultId] : 'Описание роли недоступно.');
+    roleDialog.showModal();
+  });
+  return button;
+}
+function roleText(id, name, character, text = name) {
+  return id ? bindRoleDescription(node('button', text, 'role-text'), id, name, character) : node('span', text);
+}
+function tag(text,team,element='span'){return node(element,text,`tag ${team==='GOOD'||team==='GOOD_WINS'?'good':team==='EVIL'||team==='EVIL_WINS'?'evil':'neutral'}`);}
 function table(headers,rows){
   const wrap=node('div',null,'table-wrap'),t=node('table'),head=node('thead'),tr=node('tr');
   for(const h of headers){const th=node('th',h);th.scope='col';tr.append(th);}head.append(tr);t.append(head);
@@ -36,14 +41,26 @@ function table(headers,rows){
 }
 function profileCell(p){const cell=node('span');cell.append(node('span',p.gameNickname));cell.append(node('br'));
   cell.append(node('span',p.publicId?`Профиль: ${p.databaseName}`:'Гость · без привязки',p.publicId?'small':'guest'));return cell;}
-function roleChain(p, roleName){
+function roleTag(id, roleName, characterFor, alignment) {
+  const name = roleName(id);
+  const pill = tag(name, alignment, id ? 'button' : 'span');
+  pill.classList.add('role-pill');
+  if (id) {
+    const character = characterFor(id);
+    pill.prepend(roleArt(id, name, character, alignment));
+    bindRoleDescription(pill, id, name, character, alignment);
+  }
+  return pill;
+}
+function roleChain(p, roleName, characterFor){
   const chain=node('div',null,'role-chain');
-  const entries=[{name:roleName(p.dealtRoleLabel),title:'При раздаче'},
-    {name:roleName(p.finalRoleId),title:'В конце'},
-    ...(p.relatedRoleId?[{name:roleName(p.relatedRoleId),title:'Связанная роль / способность'}]:[])];
-  const unique=entries.filter((entry,i)=>i===0||entry.name.toLowerCase()!==entries[i-1].name.toLowerCase());
-  unique.forEach((entry,i)=>{if(i){const arrow=node('span','→','role-arrow');arrow.setAttribute('aria-hidden','true');chain.append(arrow);}const pill=tag(entry.name,p.finalAlignment);pill.title=entry.title;chain.append(pill);});
-  chain.setAttribute('aria-label',unique.map(e=>`${e.title}: ${e.name}`).join(' → '));return chain;
+  const entries=[...(p.dealtRoleLabel && p.dealtRoleLabel !== 'unknown'
+      ? [{id:p.dealtRoleLabel,title:'При раздаче'}] : []),
+    {id:p.finalRoleId,title:'В конце'},
+    ...(p.relatedRoleId?[{id:p.relatedRoleId,title:'Связанная роль / способность'}]:[])];
+  const unique=entries.filter((entry,i)=>i===0||roleKey(roleName(entry.id))!==roleKey(roleName(entries[i-1].id)));
+  unique.forEach((entry,i)=>{if(i){const arrow=node('span','→','role-arrow');arrow.setAttribute('aria-hidden','true');chain.append(arrow);}const pill=roleTag(entry.id,roleName,characterFor,p.finalAlignment);pill.title=entry.title;chain.append(pill);});
+  chain.setAttribute('aria-label',unique.map(e=>`${e.title}: ${roleName(e.id)}`).join(' → '));return chain;
 }
 function dateLabel(value){const date=new Date(value);return Number.isNaN(date.valueOf())?value:date.toLocaleDateString('ru-RU',{dateStyle:'medium'});}
 function countLabel(value,one,few,many){const n=Math.abs(value)%100,last=n%10;return `${value} ${n>10&&n<20?many:last===1?one:last>1&&last<5?few:many}`;}
@@ -82,19 +99,29 @@ function shareGame(gameId) {
 }
 function gameCard(game){
   const scenario = catalog.get(scenarioFor(game.script.name)?.id);
-  const characterFor = id => scenario?.lookup.get(roleKey(id));
-  const roleName = id => characterFor(id)?.name ?? role(id);
+  const characterFor = id => resolveRole(id, scenario);
+  const roleName = id => role(id, scenario);
+  const roleLink = id => roleText(id, roleName(id), characterFor(id));
   const details=node('details',null,'game');details.id=`game-${game.gameId}`;
   const summary=node('summary'),title=node('div',null,'game-title-wrap');
   title.append(node('div',`${dateLabel(game.date)} · ${game.script.name}`,'game-title'));
   title.append(node('div',`${countLabel(game.participants.length,'игрок','игрока','игроков')} · ${countLabel(game.snapshots.length,'страница гримуара','страницы гримуара','страниц гримуара')}`,'game-subtitle'));
-  summary.append(title,tag(winners[game.winner]??game.winner,game.winner));details.append(summary);
+  const result=tag(winners[game.winner]??game.winner,game.winner);
+  result.classList.add('game-result');
+  summary.append(title,result);details.append(summary);
   const body=node('div',null,'game-body');body.append(shareGame(game.gameId));
   if(game.title)body.append(node('p',game.title,'notes'));body.append(node('h3','Итоговый состав'));
   const roster=table(['Место','Игрок / профиль','Роли'],game.participants.map(p=>[
-    p.order+1,profileCell(p),roleChain(p,roleName)]));roster.classList.add('roster-table');body.append(roster);
+    p.order+1,profileCell(p),roleChain(p,roleName,characterFor)]));roster.classList.add('roster-table');body.append(roster);
   if(game.fabled.length || game.demonBluffs.length || game.travelerCountAsExported){
-    body.append(node('p',`Путешественников: ${game.travelerCountAsExported}. Легендарные: ${game.fabled.map(roleName).join(', ')||'—'}. Блефы Демона: ${game.demonBluffs.map(roleName).join(', ')||'—'}.`,'notes'));
+    const notes = node('div', null, 'notes game-role-notes');
+    notes.append(node('span', `Странников: ${game.travelerCountAsExported}`));
+    for (const [label, ids] of [['Сказочники', game.fabled], ['Блефы Демона', game.demonBluffs]]) {
+      const group = node('div', ids.length ? `${label}: ` : `${label}: —`);
+      group.append(...ids.map(id => roleTag(id, roleName, characterFor)));
+      notes.append(group);
+    }
+    body.append(notes);
   }
   const controls=node('div',null,'snapshot-control'),label=node('label','Гримуар'),select=node('select');select.setAttribute('aria-label',`Страница гримуара игры ${game.caseNumber}`);
   for(const page of game.snapshots){const option=node('option',`Страница ${page.index+1}`);option.value=String(page.index);select.append(option);}
@@ -106,12 +133,21 @@ function gameCard(game){
   tokensButton.onclick=()=>{visual=true;renderSnapshot();};tableButton.onclick=()=>{visual=false;renderSnapshot();};
   function renderSnapshot(){const page=game.snapshots.find(p=>p.index===Number(select.value));
     tokensButton.setAttribute('aria-pressed',String(visual));tableButton.setAttribute('aria-pressed',String(!visual));
-    if(visual){snapshot.replaceChildren(renderGrimoire(page,roleName,characterFor));return;}
+    if(visual){snapshot.replaceChildren(renderGrimoire(page,roleName,characterFor,bindRoleDescription));return;}
     snapshot.replaceChildren(table(['Место','Игровой ник','Роль / способность','Команда','Состояние','Голос мёртвого','Напоминания'],page.tokens.map(t=>[
-    t.order+1,t.player_name,roleName(t.role_id)+(t.related_role_id?` → ${roleName(t.related_role_id)}`:''),tag(alignments[t.alignment]??t.alignment,t.alignment),
-    t.is_dead?'Мёртв':'Жив',t.used_ghost_vote?'Использован':'Не использован',t.reminders.map(r=>`${r.reminder} (${roleName(r.role_id)})`).join('; ')||'—'])));}
+    t.order+1,t.player_name,tableRole(t,roleLink),tag(alignments[t.alignment]??t.alignment,t.alignment),
+    t.is_dead?'Мёртв':'Жив',t.used_ghost_vote?'Использован':'Не использован',t.reminders.map(r=>{
+      const owner=reminderRole(r,roleName);
+      return owner ? `${r.reminder} (${owner})` : r.reminder;
+    }).join('; ')||'—'])));}
   select.addEventListener('change',renderSnapshot);renderSnapshot();
   body.append(node('p',`ID игры: ${game.gameId}`,'muted small'));details.append(body);return details;
+}
+function tableRole(token, roleLink) {
+  const cell = node('span');
+  cell.append(roleLink(token.role_id));
+  if (token.related_role_id) cell.append(' → ', roleLink(token.related_role_id));
+  return cell;
 }
 let currentData=null,currentHash=null,loading=false,explicitType=false,activeTab='games';
 const tabNames = ['games', 'players', 'scripts'];
@@ -179,8 +215,15 @@ function renderPage(dataset){
     const row=node('tr'),button=node('button',player.name,'profile-link');button.type='button';button.title=player.publicId;
     button.addEventListener('click',()=>{$('player-filter').value=player.publicId;renderGames();setActiveTab('games');$('games-heading').scrollIntoView({behavior:'smooth'});});
     const name=node('td');name.append(button);row.append(name);
-    for(const value of [player.games,player.dead,player.ghostVotes,Object.entries(player.roles).map(([r,n])=>`${role(r)}${n>1?` ×${n}`:''}`).join(', ')||'—'])row.append(node('td',value));
-    row.lastChild.className='role-list';$('players').append(row);
+    for(const value of [player.games,player.dead,player.ghostVotes])row.append(node('td',value));
+    const roles = node('td', null, 'role-list');
+    for (const [id, count] of Object.entries(player.roles)) {
+      if (roles.hasChildNodes()) roles.append(', ');
+      const name = role(id);
+      roles.append(roleText(id, name, resolveRole(id), count > 1 ? `${name} ×${count}` : name));
+    }
+    if (!roles.hasChildNodes()) roles.append('—');
+    row.append(roles);$('players').append(row);
     const option=node('option',player.name);option.value=player.publicId;$('player-filter').append(option);
   }
   for(const script of [...new Set(data.games.map(g=>g.script.name))]){const option=node('option',script);option.value=script;$('script-filter').append(option);}
@@ -224,7 +267,8 @@ window.addEventListener('focus',load);
 window.addEventListener('hashchange', () => openGameFromLink());
 setInterval(()=>{if(document.visibilityState==='visible')load();},60_000);
 const scenariosReady = loadScenarioCatalog().then(scenarios => {
-  for (const [id, scenario] of scenarios) catalog.set(id, scenario);
-  renderScenarioCards($('scenario-cards'), catalog, role, roleArt, node);
+  catalog = scenarios;
+  resolveRole = createRoleResolver(catalog);
+  renderScenarioCards($('scenario-cards'), catalog, role, roleArt, node, bindRoleDescription);
 });
 load();

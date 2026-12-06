@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="Тестовая статистика Blood on the Clocktower: игры, игроки и страницы гримуара.">
   <title>BOTC Aid · Статистика</title>
-  <link rel="stylesheet" href="./styles.css?v=7">
-  <script type="module" src="./app.js?v=9"></script>
+  <link rel="stylesheet" href="./styles.css?v=11">
+  <script type="module" src="./app.js?v=13"></script>
 </head>
 <body>
   <main>
@@ -50,5 +50,15 @@
       <footer id="updated" class="muted"></footer>
     </div>
   </main>
+  <dialog id="role-dialog" class="role-dialog" aria-labelledby="role-dialog-name" aria-describedby="role-dialog-ability">
+    <div class="role-dialog-heading">
+      <div id="role-dialog-art" class="role-dialog-art" aria-hidden="true"></div>
+      <h2 id="role-dialog-name"></h2>
+    </div>
+    <p id="role-dialog-ability"></p>
+    <form method="dialog">
+      <button class="button" type="submit" autofocus>Закрыть</button>
+    </form>
+  </dialog>
 </body>
 </html>

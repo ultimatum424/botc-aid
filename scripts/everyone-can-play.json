@@ -1,0 +1,475 @@
+[
+  {
+    "id": "_meta",
+    "name": "Everyone Can Play ru",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "poisoner_ru",
+      "devilsadvocate_ru",
+      "librarian_ru",
+      "empath_ru",
+      "fortuneteller_ru",
+      "grandmother_ru",
+      "clockmaker_ru",
+      "spy_ru",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "poisoner_ru",
+      "gambler_ru",
+      "monk_ru",
+      "devilsadvocate_ru",
+      "scarletwoman_ru",
+      "imp_ru",
+      "assassin_ru",
+      "moonchild_ru",
+      "grandmother_ru",
+      "ravenkeeper_ru",
+      "empath_ru",
+      "fortuneteller_ru",
+      "undertaker_ru",
+      "spy_ru",
+      "dawn"
+    ]
+  },
+  {
+    "id": "librarian_ru",
+    "name": "Библиотекарь",
+    "image": "https://botc.1nv.is/w/images/5/55/Librarian.png",
+    "team": "townsfolk",
+    "ability": "Вступление: вы узнаёте, что один из двух игроков является определённым Изгоем или что в игре отсутствуют Изгои.",
+    "firstNight": 6,
+    "otherNight": 0,
+    "firstNightReminder": "Поставьте пометку «Изгой» рядом с жетоном роли одного Изгоя, а пометку «Ложный след» — рядом с жетоном роли любого другого игрока. Укажите Библиотекарю на этих двух игроков и покажите ему жетон роли с пометкой «Изгой».",
+    "reminders": [
+      "Изгой",
+      "Ложный след"
+    ],
+    "setup": false
+  },
+  {
+    "id": "clockmaker_ru",
+    "name": "Часовщик",
+    "image": "https://botc.1nv.is/w/images/7/74/Clockmaker.png",
+    "team": "townsfolk",
+    "ability": "Вступление: вы узнаёте число шагов от Демона до ближайшего к нему Приспешника.",
+    "firstNight": 10,
+    "otherNight": 0,
+    "firstNightReminder": "Покажите жестом число шагов от Демона до ближайшего к нему Приспешника.",
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "grandmother_ru",
+    "name": "Бабушка",
+    "image": "https://botc.1nv.is/w/images/6/66/Grandmother.png",
+    "team": "townsfolk",
+    "ability": "Вступление: вы узнаёте доброго игрока и его роль. Если Демон его убивает, вы тоже умираете.",
+    "firstNight": 9,
+    "otherNight": 10,
+    "firstNightReminder": "Поставьте пометку «Внук» рядом с жетоном любой доброй роли. Покажите Бабушке жетон роли Внука и укажите на этого игрока.",
+    "otherNightReminder": "Если этой ночью Демон убил Внука, Бабушка тоже умирает.",
+    "reminders": [
+      "Внук"
+    ],
+    "setup": false
+  },
+  {
+    "id": "fortuneteller_ru",
+    "name": "Гадалка",
+    "image": "https://botc.1nv.is/w/images/6/67/Fortuneteller.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь: выберите двух игроков. Вы узнаёте, есть ли среди них Демон. Один из добрых игроков определяется вами как Демон.",
+    "firstNight": 8,
+    "otherNight": 13,
+    "firstNightReminder": "Поставьте пометку «Ложный след» рядом с жетоном любой доброй роли.\nГадалка указывает на двух игроков. Если среди них есть Демон или игрок с пометкой «Ложный след», кивните «да», иначе покачайте головой «нет».",
+    "otherNightReminder": "Гадалка указывает на двух игроков. Если среди них есть Демон или игрок с пометкой «Ложный след», кивните «да», иначе покачайте головой «нет».",
+    "reminders": [
+      "Ложный след"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-users",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "empath_ru",
+    "name": "Эмпат",
+    "image": "https://botc.1nv.is/w/images/4/4e/Empath.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь: вы узнаёте число злых игроков среди двух ваших живых соседей.",
+    "firstNight": 7,
+    "otherNight": 12,
+    "firstNightReminder": "Покажите жестом число злых игроков среди двух живых соседей Эмпата.",
+    "otherNightReminder": "Покажите жестом число злых игроков среди двух живых соседей Эмпата.",
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "monk_ru",
+    "name": "Монах",
+    "image": "https://botc.1nv.is/w/images/4/44/Monk.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь*: выберите игрока (кроме себя). Этот игрок защищён от Демона текущей ночью.",
+    "firstNight": 0,
+    "otherNight": 4,
+    "otherNightReminder": "Монах указывает на любого игрока, кроме себя. Поставьте пометку «Защищён» рядом с жетоном роли выбранного игрока.",
+    "reminders": [
+      "Защищён"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "undertaker_ru",
+    "name": "Гробовщик",
+    "image": "https://botc.1nv.is/w/images/c/c7/Undertaker.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь*: вы узнаёте роль игрока, умершего в результате казни прошедшим днём.",
+    "firstNight": 0,
+    "otherNight": 14,
+    "otherNightReminder": "Если сегодня кого-то казнили, покажите Гробовщику жетон роли казнённого игрока.",
+    "reminders": [
+      "Казнён"
+    ],
+    "setup": false
+  },
+  {
+    "id": "gambler_ru",
+    "name": "Азартный игрок",
+    "image": "https://botc.1nv.is/w/images/8/8a/Gambler.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь*: выберите игрока и попытайтесь угадать его роль. Если вы не угадали, вы умираете.",
+    "firstNight": 0,
+    "otherNight": 3,
+    "otherNightReminder": "Азартный игрок указывает на игрока и называет роль. Если он не угадал, Азартный игрок умирает.",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "artist_ru",
+    "name": "Художник",
+    "image": "https://botc.1nv.is/w/images/a/a5/Artist.png",
+    "team": "townsfolk",
+    "ability": "Один раз за игру, днём: приватно задайте Рассказчику любой вопрос, на который можно ответить «да» или «нет».",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "slayer_ru",
+    "name": "Истребитель",
+    "image": "https://botc.1nv.is/w/images/6/6e/Slayer.png",
+    "team": "townsfolk",
+    "ability": "Один раз за игру, днём: публично выберите игрока. Если этот игрок – Демон, он умирает.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "fool_ru",
+    "name": "Шут",
+    "image": "https://botc.1nv.is/w/images/7/70/Fool.png",
+    "team": "townsfolk",
+    "ability": "Первый раз, когда вы умираете, вы не умираете.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "ravenkeeper_ru",
+    "name": "Смотритель воронов",
+    "image": "https://botc.1nv.is/w/images/3/37/Ravenkeeper.png",
+    "team": "townsfolk",
+    "ability": "Если вы умираете ночью, вы просыпаетесь: выберите игрока. Вы узнаёте его роль.",
+    "firstNight": 0,
+    "otherNight": 11,
+    "otherNightReminder": "Если Смотритель воронов умер этой ночью, он указывает на игрока — покажите ему жетон роли этого игрока.",
+    "reminders": [],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "mayor_ru",
+    "name": "Мэр",
+    "image": "https://botc.1nv.is/w/images/2/20/Mayor.png",
+    "team": "townsfolk",
+    "ability": "Если в живых осталось 3 игрока и не происходит казни, ваша команда побеждаёт. Если вы умираете ночью, вместо вас может умереть другой игрок.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "drunk_ru",
+    "name": "Пьяница",
+    "image": "https://botc.1nv.is/w/images/1/14/Drunk.png",
+    "team": "outsider",
+    "ability": "Вы не знаете, что вы – Пьяница. Вы считаете себя определённым Горожанином.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "remindersGlobal": [
+      "Пьян"
+    ],
+    "setup": true
+  },
+  {
+    "id": "recluse_ru",
+    "name": "Затворник",
+    "image": "https://botc.1nv.is/w/images/0/02/Recluse.png",
+    "team": "outsider",
+    "ability": "Вы можете определяться злым и как Приспешник или Демон, даже будучи мёртвым.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "saint_ru",
+    "name": "Святой",
+    "image": "https://botc.1nv.is/w/images/b/bc/Saint.png",
+    "team": "outsider",
+    "ability": "Если вы умираете в результате казни, ваша команда проигрывает.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "moonchild_ru",
+    "name": "Дитя луны",
+    "image": "https://botc.1nv.is/w/images/7/7d/Moonchild.png",
+    "team": "outsider",
+    "ability": "Когда вы узнаёте, что умерли, публично выберите живого игрока. Ночью, если этот игрок был добрым, он умирает.",
+    "firstNight": 0,
+    "otherNight": 9,
+    "otherNightReminder": "Когда Дитя луны умирает, он публично выбирает живого игрока. Если выбранный игрок добрый, этой ночью он умирает.",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false
+  },
+  {
+    "id": "baron_ru",
+    "name": "Барон",
+    "image": "https://botc.1nv.is/w/images/4/40/Baron.png",
+    "team": "minion",
+    "ability": "В игре присутствует большее число Изгоев. [+2 Изгоя]",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": true
+  },
+  {
+    "id": "poisoner_ru",
+    "name": "Отравитель",
+    "image": "https://botc.1nv.is/w/images/7/74/Poisoner.png",
+    "team": "minion",
+    "ability": "Каждую ночь: выберите игрока. Этот игрок отравлен текущей ночью и следующим днём.",
+    "firstNight": 4,
+    "otherNight": 2,
+    "firstNightReminder": "Отравитель указывает на игрока. Поставьте пометку «Отравлен» рядом с жетоном роли выбранного игрока.",
+    "otherNightReminder": "Отравитель указывает на игрока. Поставьте пометку «Отравлен» рядом с жетоном роли выбранного игрока.",
+    "reminders": [
+      "Отравлен"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      }
+    ]
+  },
+  {
+    "id": "assassin_ru",
+    "name": "Убийца",
+    "image": "https://botc.1nv.is/w/images/6/69/Assassin.png",
+    "team": "minion",
+    "ability": "Один раз за игру, ночью*: выберите игрока. Он умирает, даже если по какой-либо причине не может умереть.",
+    "firstNight": 0,
+    "otherNight": 8,
+    "otherNightReminder": "Если Убийца ещё не использовал способность, он может указать на игрока — тот умирает. После этого Убийца теряет способность.",
+    "reminders": [
+      "Мёртв",
+      "Нет способности"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      },
+      {
+        "type": "openModal",
+        "label": "Используй способность",
+        "icon": "fa-solid fa-circle",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "devilsadvocate_ru",
+    "name": "Адвокат дьявола",
+    "image": "https://botc.1nv.is/w/images/5/5d/Devilsadvocate.png",
+    "team": "minion",
+    "ability": "Каждую ночь: выберите живого игрока (не того же, что в прошлую ночь). Если на следующий день его казнят, он не умирает.",
+    "firstNight": 5,
+    "otherNight": 5,
+    "firstNightReminder": "Адвокат дьявола указывает на живого игрока (не того же, что прошлой ночью). Поставьте пометку «Переживает казнь» рядом с жетоном роли этого игрока.",
+    "otherNightReminder": "Адвокат дьявола указывает на живого игрока (не того же, что прошлой ночью). Поставьте пометку «Переживает казнь» рядом с жетоном роли этого игрока.",
+    "reminders": [
+      "Переживает казнь"
+    ],
+    "setup": false
+  },
+  {
+    "id": "spy_ru",
+    "name": "Шпион",
+    "image": "https://botc.1nv.is/w/images/3/36/Spy.png",
+    "team": "minion",
+    "ability": "Каждую ночь: загляните в Гримуар. Вы можете определяться добрым и как Горожанин или Изгой, даже будучи мёртвым.",
+    "firstNight": 11,
+    "otherNight": 15,
+    "firstNightReminder": "Покажите Шпиону Гримуар на нужное ему время.",
+    "otherNightReminder": "Покажите Шпиону Гримуар на нужное ему время.",
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "scarletwoman_ru",
+    "name": "Блудница",
+    "image": "https://botc.1nv.is/w/images/a/ac/Scarletwoman.png",
+    "team": "minion",
+    "ability": "Если живы хотя бы 5 игроков (Странники не считаются) и Демон умирает, вы становитесь Демоном.",
+    "firstNight": 0,
+    "otherNight": 6,
+    "otherNightReminder": "Если Демон умер, а живых игроков было хотя бы 5, Блудница становится Демоном. Покажите новому Демону карточку «Вы теперь» и жетон роли Чёрта.",
+    "reminders": [
+      "Демон"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Вы теперь",
+        "icon": "fa-solid fa-wand-magic",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "imp_ru",
+    "name": "Чёрт",
+    "image": "https://botc.1nv.is/w/images/b/b3/Imp.png",
+    "team": "demon",
+    "ability": "Каждую ночь*: выберите игрока. Он умирает. Если вы убиваете себя таким образом, один из Приспешников становится Чёртом.",
+    "firstNight": 0,
+    "otherNight": 7,
+    "otherNightReminder": "Чёрт указывает на игрока — тот умирает. Если Чёрт выбрал себя, замените жетон роли одного из живых Приспешников на Чёрта и покажите новому Чёрту карточку «Вы теперь» и его жетон роли.",
+    "reminders": [
+      "Мёртв"
+    ],
+    "setup": false,
+    "actions": [
+      {
+        "type": "openModal",
+        "label": "Сделай выбор",
+        "icon": "fa-solid fa-user",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 7
+        }
+      },
+      {
+        "type": "openModal",
+        "label": "Вы теперь",
+        "icon": "fa-solid fa-wand-magic",
+        "buttonClass": "btn-primary",
+        "dispatch": {
+          "modalType": "card",
+          "cardIndex": 4
+        }
+      }
+    ]
+  }
+]

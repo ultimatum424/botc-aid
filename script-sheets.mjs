@@ -1,0 +1,138 @@
+export const sheetScenarios = [
+  {
+    id: 'demon-i-barely-know-her',
+    title: 'Demon? I Barely Know Her!',
+    roster: {
+      townsfolk: 'pixie balloonist villageidiot lycanthrope slayer cannibal',
+      outsider: 'hermit lunatic recluse mutant',
+      minion: 'psychopath vizier',
+      demon: 'ojo',
+    },
+    meta: {
+      firstNight: 'dusk angel minioninfo lunatic demoninfo pixie balloonist villageidiot dawn vizier'.split(' '),
+      otherNight: 'dusk duchess lunatic lycanthrope ojo balloonist villageidiot dawn'.split(' '),
+    },
+  },
+  {
+    id: 'worm-of-doubt',
+    title: 'Червь сомнения',
+    aliases: ['Worm of Doubt', 'The Worm of Doubt'],
+    roster: {
+      townsfolk: 'pixie undertaker exorcist fisherman slayer juggler',
+      outsider: 'drunk lunatic',
+      minion: 'devilsadvocate marionette',
+      demon: 'lleech',
+      fabled: 'sentinel',
+    },
+    meta: {author: 'OJ'},
+  },
+  {
+    id: 'nobody-fucking-move',
+    title: 'Nobody Fucking Move',
+    roleNames: {alsaahir: 'Аль-Сахер'},
+    roster: {
+      townsfolk: 'snakecharmer alsaahir slayer philosopher alchemist virgin',
+      outsider: 'heretic damsel klutz',
+      minion: 'psychopath goblin boomdandy',
+      demon: 'pukka vortox',
+      fabled: 'sentinel duchess',
+    },
+    meta: {
+      firstNight: 'dusk philosopher alchemist snakecharmer pukka damsel dawn'.split(' '),
+      otherNight: 'dusk philosopher snakecharmer pukka vortox dawn'.split(' '),
+    },
+  },
+  {
+    id: 'the-minion-monty-hall-paradox',
+    title: 'The Minion Monty Hall Paradox',
+    roleNames: {alsaahir: 'Аль-Сахер'},
+    roster: {
+      townsfolk: 'villageidiot gambler alsaahir seamstress cannibal sage',
+      outsider: 'lunatic snitch',
+      minion: 'devilsadvocate vizier',
+      demon: 'pukka vigormortis',
+      fabled: 'sentinel',
+    },
+    meta: {author: 'LivFreeOrPie / Bill Pz'},
+  },
+  {
+    id: 'going-under',
+    title: 'Идём ко дну',
+    aliases: ['Going Under'],
+    roster: {
+      townsfolk: 'clockmaker empath dreamer slayer courtier mayor',
+      outsider: 'lunatic klutz',
+      minion: 'scarletwoman spy',
+      demon: 'vortox',
+      fabled: 'doomsayer sentinel',
+    },
+    meta: {author: 'Evin Donohoe'},
+  },
+  {
+    id: 'deal-with-the-djinn',
+    title: 'Сделка с Джинном',
+    roster: {
+      townsfolk: 'chef investigator librarian dreamer fortuneteller oracle innkeeper exorcist seamstress slayer fisherman ravenkeeper mayor',
+      outsider: 'drunk hatter plaguedoctor politician',
+      minion: 'witch assassin scarletwoman baron',
+      demon: 'nodashii imp vortox',
+    },
+    extraCharacters: [{
+      id: 'dealwithdjinn',
+      artId: 'djinn',
+      name: 'Сделка с Джинном',
+      team: 'fabled',
+      ability: 'После заявки на номинацию номинирующий может добровольно умереть. Тогда способность номинированного игрока срабатывает дважды до заката следующего дня.',
+    }],
+  },
+  {
+    id: 'how-to-train-your-teammate',
+    title: 'How to Train Your Teammate',
+    abilities: {
+      mathematician: 'Каждую ночь вы узнаёте, сколько способностей игроков сработало неправильно с рассвета. На листе отдельно отмечены Дурачок, Безумец и Марионетка.',
+      lunatic: 'Вы считаете себя Демоном. Демон знает, что вы в игре, и видит ваши ночные выборы. Вы не узнаете, если стали злым Фан Гу.',
+      damsel: 'Приспешники знают, что вы в игре. Вместо Марионетки это узнаёт Демон. Если Приспешник публично угадает, что вы Дамочка, ваша команда проигрывает. На такую догадку есть одна попытка за игру.',
+      boffin: 'Демон получает способность доброй роли, которой нет в игре, и сохраняет её даже пьяным или отравленным. Вы оба знаете эту роль. Если есть свободный жетон Дурачка, можно дать Демону его способность.',
+      fanggu: 'Начиная со второй ночи выбирайте игрока, который умрёт. В первый раз, когда от вашего выбора должен погибнуть Изгой, он становится злым Фан Гу, а вы погибаете вместо него. В этом сценарии в игре хотя бы один Изгой.',
+    },
+    roster: {
+      townsfolk: 'villageidiot mathematician alsaahir nightwatchman artist mayor',
+      outsider: 'lunatic damsel',
+      minion: 'marionette boffin',
+      demon: 'fanggu',
+      fabled: 'djinn',
+    },
+    meta: {author: 'leos_punch'},
+  },
+  {
+    id: 'patient-zero',
+    title: 'Нулевой пациент',
+    aliases: ['Patient Zero'],
+    roster: {
+      townsfolk: 'investigator pixie empath dreamer mathematician oracle monk artist fisherman huntsman soldier ravenkeeper cannibal',
+      outsider: 'puzzlemaster recluse mutant damsel barber',
+      minion: 'poisoner spy scarletwoman boomdandy marionette',
+      demon: 'nodashii',
+      fabled: 'sentinel',
+    },
+  },
+  {
+    id: 'sects-and-violets',
+    title: 'Sects & Violets',
+    aliases: ['Sects and Violets'],
+    roster: {
+      townsfolk: 'clockmaker dreamer snakecharmer mathematician flowergirl towncrier oracle savant seamstress philosopher artist juggler sage',
+      outsider: 'mutant sweetheart barber klutz',
+      minion: 'witch cerenovus pithag eviltwin',
+      demon: 'fanggu vigormortis vortox nodashii',
+    },
+  },
+  {
+    id: 'travelers-and-fabled',
+    title: 'Странники и сказочники',
+    roster: {
+      traveller: 'bureaucrat thief gunslinger scapegoat beggar apprentice matron bishop voudon judge barista harlot butcher bonecollector deviant gangster',
+      fabled: 'doomsayer angel buddhist hellslibrarian revolutionary fiddler toymaker stormcatcher ferryman fibbin duchess sentinel spiritofivory djinn',
+    },
+  },
+];

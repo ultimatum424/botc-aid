@@ -1,0 +1,166 @@
+[
+  {
+    "id": "_meta",
+    "author": "leos_punch",
+    "name": "Сны при температуре 40",
+    "firstNight": [
+      "dusk",
+      "opera_actor_ru",
+      "minioninfo",
+      "demoninfo",
+      "damsel_ru",
+      "amnesiac_ru",
+      "villageidiot_ru",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "legion_ru",
+      "damsel_ru",
+      "amnesiac_ru",
+      "villageidiot_ru",
+      "dawn"
+    ]
+  },
+  {
+    "id": "opera_actor_ru",
+    "name": "Оперный актёр",
+    "image": "https://bloodstar.clocktica.com/p/leospunch/root/_root.png",
+    "team": "townsfolk",
+    "ability": "Все Оперные актеры знают друг друга. Победившие проигрывают, а проигравшие побеждают, даже когда все Оперные актеры мертвы. [Все добрые игроки — Оперные актеры].",
+    "firstNight": 2,
+    "otherNight": 0,
+    "firstNightReminder": "Каждый Оперный актер узнаёт, кто в его команде, и, следовательно, знает, кто является злыми игроками. Однако они не знают, кто является Демоном.",
+    "reminders": [],
+    "setup": true
+  },
+  {
+    "id": "villageidiot_ru",
+    "name": "Дурачок",
+    "image": "https://botc.1nv.is/w/images/7/78/Villageidiot.png",
+    "team": "townsfolk",
+    "ability": "Каждую ночь: выберите игрока. Вы узнаёте его сторону. [От +0 до +2 Дурачков. Один из дополнительных пьян]",
+    "firstNight": 7,
+    "otherNight": 5,
+    "firstNightReminder": "Пробудите Дурачка. Он указывает на игрока. Покажите жест «Добрый» (палец вверх) или «Злой» (палец вниз). Усыпите его. Повторите для каждого Дурачка.",
+    "otherNightReminder": "Пробудите Дурачка. Он указывает на игрока. Покажите жест «Добрый» (палец вверх) или «Злой» (палец вниз). Усыпите его. Повторите для каждого Дурачка.",
+    "reminders": [
+      "Пьян"
+    ],
+    "setup": true
+  },
+  {
+    "id": "artist_ru",
+    "name": "Художник",
+    "image": "https://botc.1nv.is/w/images/a/a5/Artist.png",
+    "team": "townsfolk",
+    "ability": "Один раз за игру, днём: приватно задайте Рассказчику любой вопрос, на который можно ответить «да» или «нет».",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "slayer_ru",
+    "name": "Истребитель",
+    "image": "https://botc.1nv.is/w/images/6/6e/Slayer.png",
+    "team": "townsfolk",
+    "ability": "Один раз за игру, днём: публично выберите игрока. Если этот игрок — Демон, он умирает.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Нет способности", "Нет способности", "Нет способности", "Нет способности", "Нет способности", "Нет способности"
+    ],
+    "setup": false
+  },
+  {
+    "id": "amnesiac_ru",
+    "name": "Амнезиак",
+    "image": "https://botc.1nv.is/w/images/5/55/Amnesiac.png",
+    "team": "townsfolk",
+    "ability": "Вы не знаете, что у вас за способность. Каждый день: приватно попробуйте её угадать. Вы узнаёте, насколько точной была догадка.",
+    "firstNight": 6,
+    "otherNight": 4,
+    "firstNightReminder": "Определите способность Амнезиака до начала игры. Если его способность требует пробуждения этой ночью — пробудите его и отыграйте способность.",
+    "otherNightReminder": "Если способность Амнезиака требует пробуждения этой ночью — пробудите его и отыграйте способность.",
+    "reminders": [
+      "?"
+    ],
+    "setup": false
+  },
+  {
+    "id": "atheist_ru",
+    "name": "Атеист",
+    "image": "https://script.bloodontheclocktower.com/src/assets/icons/carousel/atheist_g.webp",
+    "team": "townsfolk",
+    "ability": "Рассказчик может нарушать правила игры, и если вас казнят, добрые побеждают, даже если вы мертвы. [В игре нет злых ролей]",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": true
+  },
+  {
+    "id": "pacifist_ru",
+    "name": "Пацифист",
+    "image": "https://botc.1nv.is/w/images/4/4a/Pacifist.png",
+    "team": "townsfolk",
+    "ability": "Казнённые добрые игроки могут не умереть.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "heretic_ru",
+    "name": "Еретик",
+    "image": "https://botc.1nv.is/w/images/8/81/Heretic.png",
+    "team": "outsider",
+    "ability": "Победившие проигрывают, а проигравшие побеждают, даже если вы мертвы.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "damsel_ru",
+    "name": "Дамочка",
+    "image": "https://botc.1nv.is/w/images/b/b6/Damsel.png",
+    "team": "outsider",
+    "ability": "Все Приспешники знают, что Дамочка в игре. Если Приспешник публично угадает, что это вы (один раз за игру), ваша команда проигрывает.",
+    "firstNight": 5,
+    "otherNight": 3,
+    "firstNightReminder": "Пробудите всех Приспешников. Покажите им жетон «Дамочка». Усыпите Приспешников.",
+    "reminders": [
+      "Догадка потрачена"
+    ],
+    "setup": false
+  },
+  {
+    "id": "legion_ru",
+    "name": "Легион",
+    "image": "https://botc.1nv.is/w/images/2/25/Legion.png",
+    "team": "demon",
+    "ability": "Каждую ночь*: один из игроков может умереть. Казни не утверждаются, если проголосовали только злые игроки. Вы также определяетесь как Приспешник. [Большинство игроков — Легион]",
+    "firstNight": 0,
+    "otherNight": 2,
+    "otherNightReminder": "Вы можете решить, что один из игроков умирает. Если да — выберите игрока, он умирает.",
+    "reminders": [
+      "Мёртв",
+      "Скоро умрёт"
+    ],
+    "setup": true
+  },
+  {
+    "id": "bootlegger_ru",
+    "name": "Бутлегер",
+    "image": "https://botc.1nv.is/w/images/9/97/Bootlegger.png",
+    "team": "fabled",
+    "ability": "В этом сценарии используются авторские роли или нестандартные правила. Рассказчик может изменять правила игры.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  }
+]
