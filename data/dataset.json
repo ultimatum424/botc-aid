@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-12-05T18:10:44.718Z",
-  "publicationRevision": 16,
+  "generatedAt": "2026-12-06T21:36:24.120Z",
+  "publicationRevision": 20,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -71,6 +71,927 @@
     }
   ],
   "games": [
+    {
+      "schemaVersion": 1,
+      "isTest": false,
+      "gameId": "ee0f361b-f447-4c80-a8cc-a50024a3da33",
+      "caseNumber": null,
+      "title": "",
+      "script": {
+        "id": 180,
+        "version": "1.0.0",
+        "name": "Sects and Violets"
+      },
+      "date": "2026-12-05T19:39:58.597Z",
+      "winner": "GOOD_WINS",
+      "playerCountAsExported": 8,
+      "travelerCountAsExported": 0,
+      "fabled": [],
+      "demonBluffs": [
+        "klutz",
+        "mathematician",
+        "artist"
+      ],
+      "participants": [
+        {
+          "order": 0,
+          "publicId": "e60098b9-4e05-4b59-a9b0-efbe123e0dce",
+          "databaseName": "obliseyouv20",
+          "gameNickname": "obliseyouv20",
+          "dealtRoleLabel": "Цветочница",
+          "finalRoleId": "flowergirl",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 1,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Leo",
+          "dealtRoleLabel": "clockmaker",
+          "finalRoleId": "clockmaker",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 2,
+          "publicId": "260c8743-8504-44a1-9ced-83f10bb6ad22",
+          "databaseName": "ultimatum",
+          "gameNickname": "ultimatum",
+          "dealtRoleLabel": "Оракул",
+          "finalRoleId": "oracle",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 3,
+          "publicId": "db3d1003-7fa2-4353-a1ff-5674c4dd94c3",
+          "databaseName": "Massonov",
+          "gameNickname": "Massonov",
+          "dealtRoleLabel": "Жонглёр",
+          "finalRoleId": "juggler",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 4,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "мира",
+          "dealtRoleLabel": "cerenovus",
+          "finalRoleId": "cerenovus",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 5,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Ош поро кугу юмо",
+          "dealtRoleLabel": "vortox",
+          "finalRoleId": "vortox",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 6,
+          "publicId": "dd2c6f17-c9ab-4ba2-8c20-7de582da2bfc",
+          "databaseName": "izvinis, da",
+          "gameNickname": "Демиан тул",
+          "dealtRoleLabel": "Философ",
+          "finalRoleId": "seamstress",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        }
+      ],
+      "snapshots": [
+        {
+          "index": 0,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "TEST_A",
+              "role_id": "philosopher",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "TEST_A",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "TEST_A",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "obliseyouv20",
+              "role_id": "flowergirl",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Leo",
+              "role_id": "clockmaker",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ultimatum",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Massonov",
+              "role_id": "juggler",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "cerenovus",
+                  "reminder": "Помешан"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "мира",
+              "role_id": "cerenovus",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Ош поро кугу юмо",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "reminder": "Блеф"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Демиан тул",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 1,
       "isTest": false,
