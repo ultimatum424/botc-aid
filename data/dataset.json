@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-12-06T21:36:24.120Z",
-  "publicationRevision": 20,
+  "generatedAt": "2026-12-06T22:41:58.495Z",
+  "publicationRevision": 21,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -243,7 +243,7 @@
             },
             {
               "order": 6,
-              "player_name": "TEST_A",
+              "player_name": "Демиан тул",
               "role_id": "philosopher",
               "alignment": "GOOD",
               "is_dead": false,
@@ -320,7 +320,7 @@
             },
             {
               "order": 6,
-              "player_name": "TEST_A",
+              "player_name": "Демиан тул",
               "role_id": "seamstress",
               "alignment": "GOOD",
               "is_dead": false,
@@ -402,7 +402,7 @@
             },
             {
               "order": 6,
-              "player_name": "TEST_A",
+              "player_name": "Демиан тул",
               "role_id": "seamstress",
               "alignment": "GOOD",
               "is_dead": false,
