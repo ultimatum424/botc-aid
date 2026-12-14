@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-12-14T19:05:19.037Z",
-  "publicationRevision": 22,
+  "generatedAt": "2026-12-14T20:09:57.373Z",
+  "publicationRevision": 23,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -71,6 +71,854 @@
     }
   ],
   "games": [
+    {
+      "schemaVersion": 1,
+      "isTest": false,
+      "gameId": "dfbdee95-303b-4e8f-9574-3dd806b2cb35",
+      "caseNumber": null,
+      "title": "",
+      "script": {
+        "id": "9e517fab-5dc0-476e-afde-b603fd46cc1f",
+        "version": "1.0.0",
+        "name": "Сделка с Джинном"
+      },
+      "date": "2026-12-14T20:09:51.308Z",
+      "winner": "EVIL_WINS",
+      "playerCountAsExported": 9,
+      "travelerCountAsExported": 0,
+      "fabled": [],
+      "demonBluffs": [
+        "fisherman",
+        "ravenkeeper",
+        "exorcist"
+      ],
+      "participants": [
+        {
+          "order": 0,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Котя",
+          "dealtRoleLabel": "Мэр",
+          "finalRoleId": "mayor",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 1,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Наталья",
+          "dealtRoleLabel": "Швея",
+          "finalRoleId": "seamstress",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 2,
+          "publicId": "dd2c6f17-c9ab-4ba2-8c20-7de582da2bfc",
+          "databaseName": "izvinis, da",
+          "gameNickname": "iсаша",
+          "dealtRoleLabel": "Трактирщик",
+          "finalRoleId": "innkeeper",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 3,
+          "publicId": "abae6065-7433-4b84-b00d-9fcc42e62535",
+          "databaseName": "Deny_kisa",
+          "gameNickname": "Deny_kisa",
+          "dealtRoleLabel": "plaguedoctor",
+          "finalRoleId": "plaguedoctor",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": true
+        },
+        {
+          "order": 4,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Левоверная ряженка",
+          "dealtRoleLabel": "Гадалка",
+          "finalRoleId": "fortuneteller",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 5,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Аня",
+          "dealtRoleLabel": "Истребитель",
+          "finalRoleId": "slayer",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 6,
+          "publicId": "5750614c-885a-4909-a471-306b3a078365",
+          "databaseName": "Бубенчик",
+          "gameNickname": "Бубенчик",
+          "dealtRoleLabel": "Шляпник",
+          "finalRoleId": "hatter",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 7,
+          "publicId": "db3d1003-7fa2-4353-a1ff-5674c4dd94c3",
+          "databaseName": "Massonov",
+          "gameNickname": "Massonov",
+          "dealtRoleLabel": "Ассасин",
+          "finalRoleId": "assassin",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 8,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Амбасадор облысения",
+          "dealtRoleLabel": "Вортокс",
+          "finalRoleId": "vortox",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": false,
+          "usedGhostVote": false
+        }
+      ],
+      "snapshots": [
+        {
+          "index": 0,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Пьяный"
+                },
+                {
+                  "role_id": "vortox",
+                  "reminder": "Мёртв"
+                },
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "witch",
+                  "reminder": "Проклят"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Пьяный"
+                },
+                {
+                  "role_id": "vortox",
+                  "reminder": "Мёртв"
+                },
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "witch",
+                  "reminder": "Проклят"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Пьяный"
+                },
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vortox",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "witch",
+                  "reminder": "Проклят"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Котя",
+              "role_id": "mayor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fortuneteller",
+                  "reminder": "Ложная цель"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Пьяный"
+                },
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 2,
+              "player_name": "iсаша",
+              "role_id": "innkeeper",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": true,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Левоверная ряженка",
+              "role_id": "fortuneteller",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "vortox",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "witch",
+                  "reminder": "Проклят"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "hatter",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "innkeeper",
+                  "reminder": "Защищён"
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 8,
+              "player_name": "Амбасадор облысения",
+              "role_id": "vortox",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 1,
       "isTest": false,
