@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "isTest": false,
   "datasetId": "main",
-  "generatedAt": "2026-12-06T22:41:58.495Z",
-  "publicationRevision": 21,
+  "generatedAt": "2026-12-14T19:05:19.037Z",
+  "publicationRevision": 22,
   "players": [
     {
       "publicId": "006458f1-116d-433f-b704-a4fdc807540c",
@@ -71,6 +71,605 @@
     }
   ],
   "games": [
+    {
+      "schemaVersion": 1,
+      "isTest": false,
+      "gameId": "412c1d15-94e6-4b6f-9468-8a4eba36917d",
+      "caseNumber": null,
+      "title": "",
+      "script": {
+        "id": "9e517fab-5dc0-476e-afde-b603fd46cc1f",
+        "version": "1.0.0",
+        "name": "Сделка с Джинном"
+      },
+      "date": "2026-12-14T19:05:05.452Z",
+      "winner": "GOOD_WINS",
+      "playerCountAsExported": 10,
+      "travelerCountAsExported": 0,
+      "fabled": [
+        "djinn"
+      ],
+      "demonBluffs": [
+        "mayor",
+        "fortuneteller",
+        "hatter"
+      ],
+      "participants": [
+        {
+          "order": 0,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Дима",
+          "dealtRoleLabel": "assassin",
+          "finalRoleId": "assassin",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 1,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Наталья",
+          "dealtRoleLabel": "Чумной Доктор",
+          "finalRoleId": "plaguedoctor",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 2,
+          "publicId": "dd2c6f17-c9ab-4ba2-8c20-7de582da2bfc",
+          "databaseName": "izvinis, da",
+          "gameNickname": "ЯЯЯЗЬЬ!11",
+          "dealtRoleLabel": "Рыбак",
+          "finalRoleId": "fisherman",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 3,
+          "publicId": "abae6065-7433-4b84-b00d-9fcc42e62535",
+          "databaseName": "Deny_kisa",
+          "gameNickname": "Deny_kisa",
+          "dealtRoleLabel": "Политик",
+          "finalRoleId": "politician",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 4,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Распутный творог",
+          "dealtRoleLabel": "Барон",
+          "finalRoleId": "imp",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 5,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Аня",
+          "dealtRoleLabel": "Швея",
+          "finalRoleId": "seamstress",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 6,
+          "publicId": "5750614c-885a-4909-a471-306b3a078365",
+          "databaseName": "Бубенчик",
+          "gameNickname": "Бубенчик",
+          "dealtRoleLabel": "Сновидец",
+          "finalRoleId": "dreamer",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 7,
+          "publicId": "db3d1003-7fa2-4353-a1ff-5674c4dd94c3",
+          "databaseName": "Massonov",
+          "gameNickname": "Massonov",
+          "dealtRoleLabel": "Чёрт",
+          "finalRoleId": "imp",
+          "relatedRoleId": null,
+          "finalAlignment": "EVIL",
+          "isDead": true,
+          "usedGhostVote": false
+        },
+        {
+          "order": 8,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Скелет",
+          "dealtRoleLabel": "Истребитель",
+          "finalRoleId": "slayer",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        },
+        {
+          "order": 9,
+          "publicId": null,
+          "databaseName": null,
+          "gameNickname": "Котя",
+          "dealtRoleLabel": "Оракул",
+          "finalRoleId": "oracle",
+          "relatedRoleId": null,
+          "finalAlignment": "GOOD",
+          "isDead": false,
+          "usedGhostVote": false
+        }
+      ],
+      "snapshots": [
+        {
+          "index": 0,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Дима",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ЯЯЯЗЬЬ!11",
+              "role_id": "fisherman",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "politician",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Распутный творог",
+              "role_id": "baron",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Скелет",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 9,
+              "player_name": "Котя",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Дима",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "."
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ЯЯЯЗЬЬ!11",
+              "role_id": "fisherman",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "politician",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 4,
+              "player_name": "Распутный творог",
+              "role_id": "baron",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Скелет",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 9,
+              "player_name": "Котя",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Дима",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "."
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ЯЯЯЗЬЬ!11",
+              "role_id": "fisherman",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fisherman",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "imp",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "politician",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Распутный творог",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Скелет",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 9,
+              "player_name": "Котя",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "tokens": [
+            {
+              "order": 0,
+              "player_name": "Дима",
+              "role_id": "assassin",
+              "alignment": "EVIL",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "orphan",
+                  "reminder": "."
+                },
+                {
+                  "role_id": "assassin",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "player_name": "Наталья",
+              "role_id": "plaguedoctor",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 2,
+              "player_name": "ЯЯЯЗЬЬ!11",
+              "role_id": "fisherman",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "fisherman",
+                  "reminder": "Нет способности"
+                },
+                {
+                  "role_id": "imp",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 3,
+              "player_name": "Deny_kisa",
+              "role_id": "politician",
+              "alignment": "GOOD",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "assassin",
+                  "reminder": "Мёртв"
+                }
+              ]
+            },
+            {
+              "order": 4,
+              "player_name": "Распутный творог",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 5,
+              "player_name": "Аня",
+              "role_id": "seamstress",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "seamstress",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "player_name": "Бубенчик",
+              "role_id": "dreamer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 7,
+              "player_name": "Massonov",
+              "role_id": "imp",
+              "alignment": "EVIL",
+              "is_dead": true,
+              "used_ghost_vote": false,
+              "reminders": []
+            },
+            {
+              "order": 8,
+              "player_name": "Скелет",
+              "role_id": "slayer",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": [
+                {
+                  "role_id": "slayer",
+                  "reminder": "Нет способности"
+                }
+              ]
+            },
+            {
+              "order": 9,
+              "player_name": "Котя",
+              "role_id": "oracle",
+              "alignment": "GOOD",
+              "is_dead": false,
+              "used_ghost_vote": false,
+              "reminders": []
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 1,
       "isTest": false,
